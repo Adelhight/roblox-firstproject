@@ -1,0 +1,11 @@
+# Roblox Studio temporäre Dateien
+*.rbxl.lock
+*.rbxlx.lock
+
+# Roblox Studio Autosave
+*.rbxl.rbxl
+*.rbxlx.rbxlx
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
